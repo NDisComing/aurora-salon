@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>L'Aura Salon & Spa | Premium Luxury Beauty & Wellness</title>
+    <meta name="description" content="Indulge in couture hair styling, advanced skincare, and rejuvenating spa rituals. Book your premium bespoke beauty experience at L'Aura Salon today. ✓">
+    
+    <!-- Open Graph / Social Meta Tags -->
+    <meta property="og:title" content="L'Aura Salon & Spa | Premium Luxury Beauty & Wellness">
+    <meta property="og:description" content="Indulge in couture hair styling, advanced skincare, and rejuvenating spa rituals. Book your premium bespoke beauty experience at L'Aura Salon today.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://laurasalonandspa.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1200">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "L'Aura Salon & Spa",
+      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1200",
+      "url": "https://laurasalonandspa.com",
+      "telephone": "+1-212-555-0198",
+      "priceRange": "$$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "742 Fifth Avenue",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10019",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Immersive Cursor Rings -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+    <!-- Ambient Luxury Particles Canvas -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Top Navigation Bar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo" id="logo">L'AURA</a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">Philosophy</a>
+                <a href="#services" class="nav-link">Treatments</a>
+                <a href="#stylists" class="nav-link">Artists</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-book-trigger" id="header-book-btn">
+                    <span>Reserve Session</span>
+                </button>
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation" id="mobile-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-nav-link">Philosophy</a>
+            <a href="#services" class="mobile-nav-link">Treatments</a>
+            <a href="#stylists" class="mobile-nav-link">Artists</a>
+            <a href="#gallery" class="mobile-nav-link">Gallery</a>
+            <a href="#reviews" class="mobile-nav-link">Reviews</a>
+            <button class="btn btn-primary btn-book-trigger mobile-book-btn">Reserve Session</button>
+        </nav>
+    </div>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-parallax" id="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-tagline scroll-reveal">Curators of Fine Beauty & Wellness</span>
+                <h1 class="hero-title scroll-reveal">
+                    Elegance<br><span class="italic-serif text-accent">Redefined</span>
+                </h1>
+                <p class="hero-subtitle scroll-reveal">
+                    A luxurious sanctuary of artistic hair design, advanced cosmetic therapies, and restorative spa rituals.
+                </p>
+                <div class="hero-ctas scroll-reveal">
+                    <button class="btn btn-primary btn-book-trigger" id="hero-cta-btn">Book Appointment</button>
+                    <a href="#services" class="btn btn-secondary">Explore Menu</a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator" id="scroll-indicator">
+                <span class="scroll-text">Scroll to Reveal</span>
+                <span class="scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- About/Philosophy Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-visual scroll-reveal reveal-left">
+                        <div class="about-img-frame">
+                            <!-- Premium generated asset dynamic overlay -->
+                            <div class="about-img-placeholder" id="about-img"></div>
+                            <div class="frame-border"></div>
+                        </div>
+                    </div>
+                    <div class="about-content scroll-reveal reveal-right">
+                        <span class="section-subtitle">The Philosophy</span>
+                        <h2 class="section-title">A Sanctuary for the Senses</h2>
+                        <p class="about-text-lead">
+                            At L'Aura, we believe that true beauty is a holistic harmony of body, mind, and spirit. We combine advanced cosmetic science with centuries-old wellness philosophies.
+                        </p>
+                        <p class="about-text">
+                            Our boutique sanctuary offers bespoke services designed uniquely for you. Every cut, color, facial, and massage is crafted with organic materials, high-precision tools, and undivided attention. Step away from the noise and elevate your beauty ritual.
+                        </p>
+                        <div class="about-badges">
+                            <div class="badge-item">
+                                <span class="badge-number">12+</span>
+                                <span class="badge-label">Master Stylists</span>
+                            </div>
+                            <div class="badge-item">
+                                <span class="badge-number">100%</span>
+                                <span class="badge-label">Organic Products</span>
+                            </div>
+                            <div class="badge-item">
+                                <span class="badge-number">5★</span>
+                                <span class="badge-label">Luxury Ratings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Treatment Menu Section -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Our Menu</span>
+                    <h2 class="section-title">Bespoke Treatments</h2>
+                    <p class="section-description">Select a category below to explore our curated experiences designed for ultimate revitalization.</p>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="tabs-container scroll-reveal">
+                    <div class="tabs-slider">
+                        <button class="tab-btn active" data-category="hair" id="tab-hair">Hair Artistry</button>
+                        <button class="tab-btn" data-category="skin" id="tab-skin">Skincare & Facials</button>
+                        <button class="tab-btn" data-category="body" id="tab-body">Wellness & Massage</button>
+                        <button class="tab-btn" data-category="nails" id="tab-nails">Nail Couture</button>
+                    </div>
+                    <span class="tabs-indicator" id="tabs-indicator"></span>
+                </div>
+
+                <!-- Services List Grid -->
+                <div class="services-grid scroll-reveal" id="services-grid">
+                    <!-- Dynamic services injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Stylists Section -->
+        <section class="stylists-section" id="stylists">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">The Artisans</span>
+                    <h2 class="section-title">Meet Our Master Stylists</h2>
+                    <p class="section-description">Our globally trained specialists have refined their craft in top design houses worldwide, dedicated to realizing your aesthetic vision.</p>
+                </div>
+
+                <div class="stylists-grid">
+                    <!-- Artist 1 -->
+                    <div class="stylist-card scroll-reveal reveal-left" id="stylist-1">
+                        <div class="stylist-image-wrapper">
+                            <div class="stylist-image-placeholder" id="stylist-img-1"></div>
+                            <div class="stylist-socials">
+                                <a href="#" aria-label="Instagram">IG</a>
+                                <a href="#" aria-label="Pinterest">PIN</a>
+                            </div>
+                        </div>
+                        <div class="stylist-info">
+                            <h3 class="stylist-name">Elena Rostova</h3>
+                            <span class="stylist-role">Artistic Director / Hair Color Specialist</span>
+                            <p class="stylist-bio">15 years of experience in couture color techniques, Balayage, and custom styling in Paris & Milan.</p>
+                        </div>
+                    </div>
+
+                    <!-- Artist 2 -->
+                    <div class="stylist-card scroll-reveal" id="stylist-2">
+                        <div class="stylist-image-wrapper">
+                            <div class="stylist-image-placeholder" id="stylist-img-2"></div>
+                            <div class="stylist-socials">
+                                <a href="#" aria-label="Instagram">IG</a>
+                                <a href="#" aria-label="Pinterest">PIN</a>
+                            </div>
+                        </div>
+                        <div class="stylist-info">
+                            <h3 class="stylist-name">Marcus Vance</h3>
+                            <span class="stylist-role">Lead Skincare Therapist</span>
+                            <p class="stylist-bio">Specialist in botanical micro-current treatments and advanced collagen-infusion skin therapy.</p>
+                        </div>
+                    </div>
+
+                    <!-- Artist 3 -->
+                    <div class="stylist-card scroll-reveal reveal-right" id="stylist-3">
+                        <div class="stylist-image-wrapper">
+                            <div class="stylist-image-placeholder" id="stylist-img-3"></div>
+                            <div class="stylist-socials">
+                                <a href="#" aria-label="Instagram">IG</a>
+                                <a href="#" aria-label="Pinterest">PIN</a>
+                            </div>
+                        </div>
+                        <div class="stylist-info">
+                            <h3 class="stylist-name">Aiko Tanaka</h3>
+                            <span class="stylist-role">Nail Artisan & Sculptor</span>
+                            <p class="stylist-bio">Pioneer in Japanese structure gels and minimal nail aesthetics, focusing on natural nail wellness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Immersive Gallery Section -->
+        <section class="gallery-section" id="gallery">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Visual Inspiration</span>
+                    <h2 class="section-title">The L'Aura Canvas</h2>
+                    <p class="section-description">A collection of custom cuts, colors, and treatments created inside our sanctuary. Hover to reveal.</p>
+                </div>
+                
+                <div class="gallery-grid scroll-reveal">
+                    <div class="gallery-item size-tall" id="gal-1">
+                        <div class="gallery-img-placeholder" id="gal-img-1"></div>
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Hair Artistry</span>
+                            <h3 class="gallery-title">Golden Dimensional Balayage</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item" id="gal-2">
+                        <div class="gallery-img-placeholder" id="gal-img-2"></div>
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Nail Couture</span>
+                            <h3 class="gallery-title">Chrome Shell Artistry</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item" id="gal-3">
+                        <div class="gallery-img-placeholder" id="gal-img-3"></div>
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Skincare</span>
+                            <h3 class="gallery-title">Signature Hydrafacial Glow</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item size-wide" id="gal-4">
+                        <div class="gallery-img-placeholder" id="gal-img-4"></div>
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Wellness</span>
+                            <h3 class="gallery-title">Aromatic Ritual Healing</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item" id="gal-5">
+                        <div class="gallery-img-placeholder" id="gal-img-5"></div>
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Hair Styling</span>
+                            <h3 class="gallery-title">Textured Bob & Fringe</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="reviews-section" id="reviews">
+            <div class="section-container">
+                <div class="reviews-slider-wrapper scroll-reveal">
+                    <div class="quote-icon">“</div>
+                    <div class="reviews-slider" id="reviews-slider">
+                        <!-- Review 1 -->
+                        <div class="review-slide active" data-index="0">
+                            <p class="review-text">
+                                L'Aura is not just a salon, it is a transcendent retreat. The custom gold-infused particles, the serene lighting, and Elena's masterful touch left my hair completely restored. I have never experienced luxury quite like this.
+                            </p>
+                            <span class="review-author">Genevieve Dubois</span>
+                            <span class="review-meta">NYC Client</span>
+                        </div>
+                        <!-- Review 2 -->
+                        <div class="review-slide" data-index="1">
+                            <p class="review-text">
+                                The facial and skincare routine by Marcus was incredibly revitalizing. They use organic botanicals that actually smell divine and feel therapeutic. My skin has never looked healthier.
+                            </p>
+                            <span class="review-author">Charlotte Sterling</span>
+                            <span class="review-meta">Vogue Director</span>
+                        </div>
+                        <!-- Review 3 -->
+                        <div class="review-slide" data-index="2">
+                            <p class="review-text">
+                                Highly recommend the structured gel manicure. Aiko is a surgeon with nails. The details are flawless, and the salon environment is purely tranquil. Worth every penny.
+                            </p>
+                            <span class="review-author">Sophia Loren</span>
+                            <span class="review-meta">Design Consultant</span>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-arrow arrow-prev" aria-label="Previous Review" id="review-prev">&#10229;</button>
+                        <div class="slider-dots" id="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                        <button class="slider-arrow arrow-next" aria-label="Next Review" id="review-next">&#10230;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <h2 class="footer-logo">L'AURA</h2>
+                    <p class="footer-desc">Curating elegance, wellness, and self-care in New York City since 2018.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">Instagram</a> / 
+                        <a href="#" aria-label="Facebook">Facebook</a> / 
+                        <a href="#" aria-label="Pinterest">Pinterest</a>
+                    </div>
+                </div>
+                <div class="footer-col links-col">
+                    <h4 class="footer-heading">Sanctuary</h4>
+                    <a href="#about" class="footer-link">Philosophy</a>
+                    <a href="#services" class="footer-link">Treatments Menu</a>
+                    <a href="#stylists" class="footer-link">Our Artisans</a>
+                    <a href="#gallery" class="footer-link">Lookbook</a>
+                </div>
+                <div class="footer-col hours-col">
+                    <h4 class="footer-heading">Hours</h4>
+                    <p class="footer-info">Tue – Fri: 9am – 8pm</p>
+                    <p class="footer-info">Saturday: 9am – 6pm</p>
+                    <p class="footer-info">Sunday: 10am – 4pm</p>
+                    <p class="footer-info highlight">Monday: Closed</p>
+                </div>
+                <div class="footer-col contact-col">
+                    <h4 class="footer-heading">Location</h4>
+                    <p class="footer-info">742 Fifth Avenue, Suite 4B</p>
+                    <p class="footer-info">New York, NY 10019</p>
+                    <p class="footer-info email-link"><a href="mailto:reserve@laurasalon.com">reserve@laurasalon.com</a></p>
+                    <p class="footer-info phone-link"><a href="tel:+12125550198">+1 (212) 555-0198</a></p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 L'Aura Salon & Spa. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Step Booking Drawer (Off-Canvas Right) -->
+    <div class="booking-drawer-overlay" id="booking-overlay" aria-hidden="true"></div>
+    <div class="booking-drawer" id="booking-drawer" role="dialog" aria-modal="true" aria-labelledby="booking-drawer-title">
+        <div class="booking-drawer-header">
+            <h3 id="booking-drawer-title" class="drawer-title">Reservation</h3>
+            <button class="btn-close-drawer" aria-label="Close booking drawer" id="booking-close-btn">&times;</button>
+        </div>
+        
+        <!-- Progress Bar Indicator -->
+        <div class="booking-progress">
+            <div class="progress-bar" id="booking-progress-bar"></div>
+            <div class="progress-steps">
+                <span class="progress-step-item active" data-step="1">1</span>
+                <span class="progress-step-item" data-step="2">2</span>
+                <span class="progress-step-item" data-step="3">3</span>
+                <span class="progress-step-item" data-step="4">4</span>
+            </div>
+        </div>
+
+        <div class="booking-drawer-body">
+            <!-- STEP 1: Service Selection -->
+            <div class="booking-step active" id="booking-step-1">
+                <h4 class="step-heading">Select Treatment Categories</h4>
+                <p class="step-instruction">You can select multiple treatments to combine in your visit.</p>
+                <div class="booking-services-list" id="booking-services-list">
+                    <!-- Populated dynamically via Javascript based on categories -->
+                </div>
+            </div>
+
+            <!-- STEP 2: Stylist Selection -->
+            <div class="booking-step" id="booking-step-2">
+                <h4 class="step-heading">Choose Your Stylist</h4>
+                <p class="step-instruction">Select a master artisan or request the first available artist.</p>
+                <div class="booking-stylist-list">
+                    <!-- Default Choice -->
+                    <label class="stylist-option active">
+                        <input type="radio" name="stylist" value="any" checked>
+                        <div class="stylist-opt-visual">
+                            <span class="avatar-letter">A</span>
+                        </div>
+                        <div class="stylist-opt-info">
+                            <span class="stylist-opt-name">First Available Master Artist</span>
+                            <span class="stylist-opt-desc">We will match you with the best stylist for your chosen services.</span>
+                        </div>
+                    </label>
+                    <!-- Custom choices populated via JS or static -->
+                    <label class="stylist-option">
+                        <input type="radio" name="stylist" value="elena">
+                        <div class="stylist-opt-visual select-elena"></div>
+                        <div class="stylist-opt-info">
+                            <span class="stylist-opt-name">Elena Rostova</span>
+                            <span class="stylist-opt-desc">Artistic Director / Color Specialist</span>
+                        </div>
+                    </label>
+                    <label class="stylist-option">
+                        <input type="radio" name="stylist" value="marcus">
+                        <div class="stylist-opt-visual select-marcus"></div>
+                        <div class="stylist-opt-info">
+                            <span class="stylist-opt-name">Marcus Vance</span>
+                            <span class="stylist-opt-desc">Lead Skincare Therapist</span>
+                        </div>
+                    </label>
+                    <label class="stylist-option">
+                        <input type="radio" name="stylist" value="aiko">
+                        <div class="stylist-opt-visual select-aiko"></div>
+                        <div class="stylist-opt-info">
+                            <span class="stylist-opt-name">Aiko Tanaka</span>
+                            <span class="stylist-opt-desc">Nail Artisan & Gel Sculptor</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- STEP 3: Date & Time Picker -->
+            <div class="booking-step" id="booking-step-3">
+                <h4 class="step-heading">Preferred Date & Time</h4>
+                <p class="step-instruction">Select your desired appointment window below.</p>
+                
+                <div class="date-picker-widget">
+                    <!-- Elegant Header for Months -->
+                    <div class="calendar-header">
+                        <button class="calendar-nav" id="calendar-prev" type="button">&larr;</button>
+                        <span class="calendar-month-year" id="calendar-month-year">June 2026</span>
+                        <button class="calendar-nav" id="calendar-next" type="button">&rarr;</button>
+                    </div>
+                    <!-- Calendar Days Grid -->
+                    <div class="calendar-grid">
+                        <div class="day-name">Su</div>
+                        <div class="day-name">Mo</div>
+                        <div class="day-name">Tu</div>
+                        <div class="day-name">We</div>
+                        <div class="day-name">Th</div>
+                        <div class="day-name">Fr</div>
+                        <div class="day-name">Sa</div>
+                        <div class="calendar-days" id="calendar-days-container">
+                            <!-- Injected by JS calendar algorithm -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="time-picker-widget">
+                    <h5 class="time-picker-title">Available Slots</h5>
+                    <div class="time-slots" id="time-slots-container">
+                        <!-- slots injected by JS based on selection -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- STEP 4: Client Info & Summary -->
+            <div class="booking-step" id="booking-step-4">
+                <h4 class="step-heading">Review & Confirm</h4>
+                <p class="step-instruction">Complete your details to secure the booking.</p>
+                
+                <form id="booking-details-form" class="details-form">
+                    <div class="form-group">
+                        <label for="client-name">Full Name</label>
+                        <input type="text" id="client-name" name="name" required placeholder="Eleanor Vance">
+                    </div>
+                    <div class="form-group">
+                        <label for="client-email">Email Address</label>
+                        <input type="email" id="client-email" name="email" required placeholder="eleanor@luxury.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="client-phone">Phone Number</label>
+                        <input type="tel" id="client-phone" name="phone" required placeholder="+1 (212) 555-0199">
+                    </div>
+                    <div class="form-group">
+                        <label for="client-notes">Special Requests / Notes</label>
+                        <textarea id="client-notes" name="notes" placeholder="Please specify if you need private rooms or have skin sensitivities."></textarea>
+                    </div>
+                </form>
+
+                <!-- Booking Summary Card -->
+                <div class="booking-summary-card">
+                    <h5 class="summary-card-title">Booking Summary</h5>
+                    <div class="summary-row">
+                        <span class="summary-label">Treatment(s):</span>
+                        <span class="summary-value" id="summary-services">None selected</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">Artisan:</span>
+                        <span class="summary-value" id="summary-stylist">First Available</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">Date & Time:</span>
+                        <span class="summary-value" id="summary-datetime">Not selected</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-row total-row">
+                        <span class="summary-label">Est. Total:</span>
+                        <span class="summary-value highlight-accent" id="summary-total">$0.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUCCESS PANEL -->
+            <div class="booking-step" id="booking-success">
+                <div class="success-illustration">
+                    <div class="checkmark-circle">
+                        <div class="checkmark-stem"></div>
+                        <div class="checkmark-kick"></div>
+                    </div>
+                </div>
+                <h4 class="step-heading text-center">Reservation Confirmed</h4>
+                <p class="success-text text-center">
+                    Thank you for choosing L'Aura. Your reservation request has been accepted. A confirmation email and calendar invitation have been sent to you.
+                </p>
+                <div class="booking-code-card">
+                    <span class="code-label">RESERVATION CODE</span>
+                    <span class="code-val" id="reservation-code">LA-89027</span>
+                </div>
+                <button class="btn btn-secondary btn-full" id="booking-success-close-btn">Return to Sanctuary</button>
+            </div>
+        </div>
+
+        <div class="booking-drawer-footer" id="booking-drawer-footer">
+            <button class="btn btn-text btn-prev" id="btn-booking-prev" disabled>Back</button>
+            <button class="btn btn-primary btn-next" id="btn-booking-next">Continue</button>
+        </div>
+    </div>
+
+    <!-- Script Links -->
+    <script src="app.js"></script>
+</body>
+</html>
